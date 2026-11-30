@@ -512,23 +512,23 @@ Se comprendió cómo equilibrar los componentes para evitar cuellos de botella (
 
 ### Evidencia fotográfica
 
-![Evidencia 1](dosdos.jpeg)
-![Evidencia 2](trestres.jpeg)
-![Evidencia 3](cuatrocuatro.jpeg)
-![Evidencia 4](cincocinco.jpeg)
-![Evidencia 5](seisseis.jpeg)
-![Evidencia 6](sietesiete.jpeg)
-![Evidencia 7](ochoocho.jpeg)
-![Evidencia 8](nuevenueve.jpeg)
-![Evidencia 9](diezdiez.jpeg)
-![Evidencia 10](onceonce.jpeg)
-![Evidencia 11](docedoce.jpeg)
-![Evidencia 12](trecetrece.jpeg)
-![Evidencia 13](catorcecatorce.jpeg)
-![Evidencia 14](quincequince.jpeg)
-![Evidencia 15](dieciseisdieciseis.jpeg)
-![Evidencia 16](diecisietediecisiete.jpeg)
-![Evidencia 17](dieciochodieciocho.jpeg)
+![Evidencia 1](dosdos.png)
+![Evidencia 2](trestres.png)
+![Evidencia 3](cuatrocuatro.png)
+![Evidencia 4](cincocinco.png)
+![Evidencia 5](seisseis.png)
+![Evidencia 6](sietesiete.png)
+![Evidencia 7](ochoocho.png)
+![Evidencia 8](nuevenueve.png)
+![Evidencia 9](diezdiez.png)
+![Evidencia 10](onceonce.png)
+![Evidencia 11](docedoce.png)
+![Evidencia 12](trecetrece.png)
+![Evidencia 13](catorcecatorce.png)
+![Evidencia 14](quincequince.png)
+![Evidencia 15](dieciseisdieciseis.png)
+![Evidencia 16](diecisietediecisiete.png)
+![Evidencia 17](dieciochodieciocho.png)
 ![Evidencia 18](diecinuevediecinueve.jpeg)
 ![Evidencia 19](veinteveinte.jpeg)
 
@@ -554,13 +554,13 @@ La práctica consistió en elaborar una guía técnica paso a paso para realizar
 
 ### Evidencia fotográfica
 
-![Evidencia 1](veintiuno2.jpeg)
-![Evidencia 2](veitidos2.jpeg)
-![Evidencia 3](veintitres2.jpeg)
-![Evidencia 4](veinticuatro4.jpeg)
-![Evidencia 5](veinticinco2.jpeg)
-![Evidencia 6](veintiseis2.jpeg)
-![Evidencia 7](veintisiete2.jpeg)
+![Evidencia 1](veintiuno2.png)
+![Evidencia 2](veitidos2.png)
+![Evidencia 3](veintitres2.png)
+![Evidencia 4](veinticuatro4.png)
+![Evidencia 5](veinticinco2.png)
+![Evidencia 6](veintiseis2.png)
+![Evidencia 7](veintisiete2.png)
 
 ### Reflexión de aprendizaje
 
@@ -583,20 +583,20 @@ La práctica consistió en elaborar una presentación sobre la arquitectura del 
 
 ### Evidencia fotográfica
 
-![Evidencia 1](2828.jpeg)
-![Evidencia 2](2929.jpeg)
-![Evidencia 3](3030.jpeg)
-![Evidencia 4](3131.jpeg)
-![Evidencia 5](3232.jpeg)
-![Evidencia 6](3333.jpeg)
-![Evidencia 7](3434.jpeg)
-![Evidencia 8](3535.jpeg)
-![Evidencia 9](3636.jpeg)
-![Evidencia 10](3737.jpeg)
-![Evidencia 11](3838.jpeg)
-![Evidencia 12](3939.jpeg)
-![Evidencia 13](4040.jpeg)
-![Evidencia 14](4141.jpeg)
+![Evidencia 1](2828.png)
+![Evidencia 2](2929.png)
+![Evidencia 3](3030.png)
+![Evidencia 4](3131.png)
+![Evidencia 5](3232.png)
+![Evidencia 6](3333.png)
+![Evidencia 7](3434.png)
+![Evidencia 8](3535.png)
+![Evidencia 9](3636.png)
+![Evidencia 10](3737.png)
+![Evidencia 11](3838.png)
+![Evidencia 12](3939.png)
+![Evidencia 13](4040.png)
+![Evidencia 14](4141.png)
 
 ### Reflexión de aprendizaje
 
@@ -619,21 +619,21 @@ La práctica consistió en realizar y documentar el mantenimiento preventivo de 
 
 ### Evidencia fotográfica
 
-![Evidencia 1](4242.jpeg)
-![Evidencia 2](4343.jpeg)
-![Evidencia 3](4444.jpeg)
-![Evidencia 4](4545.jpeg)
-![Evidencia 5](4646.jpeg)
-![Evidencia 6](4747.jpeg)
-![Evidencia 7](4848.jpeg)
-![Evidencia 8](4949.jpeg)
-![Evidencia 9](5050.jpeg)
-![Evidencia 10](5151.jpeg)
-![Evidencia 11](5252.jpeg)
-![Evidencia 12](5353.jpeg)
-![Evidencia 13](5454.jpeg)
-![Evidencia 14](5555.jpeg)
-![Evidencia 15](5656.jpeg)
+![Evidencia 1](4242.png)
+![Evidencia 2](4343.png)
+![Evidencia 3](4444.png
+![Evidencia 4](4545.png)
+![Evidencia 5](4646.png)
+![Evidencia 6](4747.png)
+![Evidencia 7](4848.png)
+![Evidencia 8](4949.png)
+![Evidencia 9](5050.png)
+![Evidencia 10](5151.png)
+![Evidencia 11](5252.png)
+![Evidencia 12](5353.png)
+![Evidencia 13](5454.png)
+![Evidencia 14](5555.png)
+![Evidencia 15](5656.png)
 
 ### Reflexión de aprendizaje
 
