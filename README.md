@@ -487,6 +487,14 @@ Finalmente, considero que los conocimientos adquiridos durante estas prácticas 
 [Conclusión](#conclusión)
 
 ---
+## Introducción
+El presente portafolio de evidencias recopila las prácticas y actividades desarrolladas durante la Unidad 3 de la asignatura de Arquitectura de Computadoras. A través de un enfoque teórico-práctico, los trabajos aquí integrados abarcan desde la selección, compatibilidad y cotización de componentes de hardware para distintas gamas de rendimiento, hasta el estudio de la arquitectura interna del chipset y la ejecución documentada de protocolos de mantenimiento preventivo y correctivo en equipos portátiles.  
+
+---
+## Objetivo
+Consolidar los conocimientos teóricos y prácticos sobre la estructura, interconexión y conservación del hardware de una computadora, demostrando la capacidad para configurar equipos balanceados según perfiles de uso, comprender la comunicación interna de la placa base y aplicar procedimientos seguros de diagnóstico y mantenimiento físico.   
+
+---
 ## 1. Rúbrica de la entrega del portafolio de la unidad anterior
 
 ### Evidencia fotográfica
@@ -506,12 +514,24 @@ Se comprendió cómo equilibrar los componentes para evitar cuellos de botella (
 
 ![Evidencia 1](dosdos.jpeg)
 ![Evidencia 2](trestres.jpeg)
-![Evidencia 1](dosdos.jpeg)
-![Evidencia 2](trestres.jpeg)
-![Evidencia 1](dosdos.jpeg)
-![Evidencia 2](trestres.jpeg)
-![Evidencia 1](dosdos.jpeg)
-![Evidencia 2](trestres.jpeg)
+![Evidencia 3](cuatrocuatro.jpeg)
+![Evidencia 4](cincocinco.jpeg)
+![Evidencia 5](seisseis.jpeg)
+![Evidencia 6](sietesiete.jpeg)
+![Evidencia 7](ochoocho.jpeg)
+![Evidencia 8](nuevenueve.jpeg)
+![Evidencia 9](diezdiez.jpeg)
+![Evidencia 10](onceonce.jpeg)
+![Evidencia 11](docedoce.jpeg)
+![Evidencia 12](trecetrece.jpeg)
+![Evidencia 13](catorcecatorce.jpeg)
+![Evidencia 14](quincequince.jpeg)
+![Evidencia 15](dieciseisdieciseis.jpeg)
+![Evidencia 16](diecisietediecisiete.jpeg)
+![Evidencia 17](dieciochodieciocho.jpeg)
+![Evidencia 18](diecinuevediecinueve.jpeg)
+![Evidencia 19](veinteveinte.jpeg)
+
 
 ### Reflexión de aprendizaje
 
@@ -525,3 +545,104 @@ Formato y presentación de costos: Las listas extensas con capturas de pantalla 
 
 Elementos de navegación del documento: Al tener 15 páginas y dos secciones principales, hace falta una guía rápida para ubicar cada apartado. Mejora: Incluir un índice general al inicio y numeración en las páginas para facilitar la lectura.
 
+---
+## Actividad. Elaboración de guía de mantenimiento
+
+### Descripción de la actividad
+
+La práctica consistió en elaborar una guía técnica paso a paso para realizar el mantenimiento preventivo y correctivo de una laptop, detallando la distribución de roles del equipo, las herramientas necesarias, la identificación de componentes internos y externos, las normas de seguridad, los procedimientos de limpieza y diagnóstico, así como las pruebas finales de funcionamiento.
+
+### Evidencia fotográfica
+
+![Evidencia 1](veintiuno2.jpeg)
+![Evidencia 2](veitidos2.jpeg)
+![Evidencia 3](veintitres2.jpeg)
+![Evidencia 4](veinticuatro4.jpeg)
+![Evidencia 5](veinticinco2.jpeg)
+![Evidencia 6](veintiseis2.jpeg)
+![Evidencia 7](veintisiete2.jpeg)
+
+### Reflexión de aprendizaje
+
+Se comprendió la importancia de aplicar normas estrictas de seguridad (como desconectar la energía y usar pulsera antiestática) antes de manipular el hardware interno, además de diferenciar entre el mantenimiento preventivo periódico y el correctivo basado en diagnóstico para prolongar la vida útil del equipo sin dañar sus componentes.
+
+### Análisis de errores y propuesta de mejora
+
+Inconsistencia en la integración del equipo: En la portada figuran tres alumnos, pero en la tabla "Integración del equipo" se redactó considerando cuatro integrantes. Mejora: Ajustar la tabla de roles a los tres integrantes reales del equipo para mantener congruencia con la portada.
+
+Cortes de tabla y formato de listas: La tabla de componentes internos se corta entre la página 3 y la 4, y en algunas listas de viñetas (herramientas y pasos) se perdieron los puntos o sangrías en ciertos renglones. Mejora: Configurar la tabla para que no divida filas entre páginas y estandarizar el formato de viñetas en todo el documento.
+
+Apoyo visual y navegación: El documento es puramente textual y carece de apoyo gráfico para identificar piezas o pasos de limpieza, además de no contar con índice ni numeración de páginas. Mejora: Agregar diagramas ilustrativos de los componentes de la laptop, un índice inicial y números de página.
+
+---
+## 1. Laboratorio Chipset
+
+### Descripción de la actividad
+
+La práctica consistió en elaborar una presentación sobre la arquitectura del chipset en placas base modernas, explicando su definición, función en la comunicación interna y evolución histórica desde el modelo tradicional (Northbridge y Southbridge) hasta las arquitecturas actuales de Intel (PCH mediante enlace DMI) y AMD (chipsets AM5 mediante enlace PCIe), incluyendo diagramas de bloques y una tabla comparativa.
+
+### Evidencia fotográfica
+
+![Evidencia 1](2828.jpeg)
+![Evidencia 2](2929.jpeg)
+![Evidencia 3](3030.jpeg)
+![Evidencia 4](3131.jpeg)
+![Evidencia 5](3232.jpeg)
+![Evidencia 6](3333.jpeg)
+![Evidencia 7](3434.jpeg)
+![Evidencia 8](3535.jpeg)
+![Evidencia 9](3636.jpeg)
+![Evidencia 10](3737.jpeg)
+![Evidencia 11](3838.jpeg)
+![Evidencia 12](3939.jpeg)
+![Evidencia 13](4040.jpeg)
+![Evidencia 14](4141.jpeg)
+
+### Reflexión de aprendizaje
+
+Se comprendió cómo la evolución del hardware desplazó las funciones críticas del antiguo Northbridge (controlador de memoria RAM y líneas PCIe principales) directamente hacia el interior del procesador para reducir latencias, dejando al chipset actual como un concentrador especializado en administrar las conexiones de entrada/salida y la expansión de periféricos.
+
+### Análisis de errores y propuesta de mejora
+
+Secuencia narrativa y dinamismo: Aunque la información está completa, la estructura podría ser aún más fluida si se agrupan los temas de forma estrictamente cronológica (iniciando con la arquitectura clásica antes de pasar a las modernas). Mejora: Reorganizar el orden de algunas diapositivas e incorporar animaciones sutiles para guiar la atención durante la exposición oral.
+
+Síntesis visual en diagramas técnicos: Algunos esquemas de interconexión contienen abundante información técnica en una sola vista. Mejora: Complementar los diagramas de bloques con señalizaciones o resaltados de color en las rutas principales para facilitar su lectura a distancia en el aula.
+
+Elementos de apoyo para la exposición: La presentación cumple con el contenido teórico y las referencias requeridas. Mejora: Añadir una diapositiva breve de conclusiones generales antes de las referencias y numerar las láminas para agilizar la navegación durante la sesión de preguntas.
+
+---
+## Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo
+
+### Descripción de la actividad
+
+La práctica consistió en realizar y documentar el mantenimiento preventivo de una laptop HP 255 G8 mediante un reporte técnico y una bitácora detallada, registrando las especificaciones del equipo, las herramientas empleadas, el procedimiento paso a paso (limpieza externa, apertura de carcasa, limpieza de memoria RAM y sopleteo del ventilador con aire comprimido) y las evidencias fotográficas de cada etapa.
+
+### Evidencia fotográfica
+
+![Evidencia 1](4242.jpeg)
+![Evidencia 2](4343.jpeg)
+![Evidencia 3](4444.jpeg)
+![Evidencia 4](4545.jpeg)
+![Evidencia 5](4646.jpeg)
+![Evidencia 6](4747.jpeg)
+![Evidencia 7](4848.jpeg)
+![Evidencia 8](4949.jpeg)
+![Evidencia 9](5050.jpeg)
+![Evidencia 10](5151.jpeg)
+![Evidencia 11](5252.jpeg)
+![Evidencia 12](5353.jpeg)
+![Evidencia 13](5454.jpeg)
+![Evidencia 14](5555.jpeg)
+![Evidencia 15](5656.jpeg)
+
+### Reflexión de aprendizaje
+
+Se comprendió la importancia de aplicar criterios de seguridad y prudencia técnica durante la intervención física de un equipo, aprendiendo que al encontrar obstáculos mecánicos (como tornillos difíciles de extraer) es preferible detener el desmontaje parcial antes que forzar las piezas y provocar daños irreversibles en la placa o componentes internos.
+
+### Análisis de errores y propuesta de mejora
+
+Distribución de evidencias fotográficas y texto: En el reporte, las fotografías están agrupadas en bloques separados de la narración del procedimiento, y en la bitácora algunas imágenes se intercalan con cortes en los párrafos. Mejora: Integrar pies de foto descriptivos debajo de cada imagen y alinearlas directamente junto al paso correspondiente para una lectura más fluida.
+
+Continuidad de tablas y formato: En ambos documentos, las tablas de registro de actividades dividen algunas filas entre páginas consecutivas y presentan ligeros desfases de alineación. Mejora: Ajustar las propiedades de tabla para evitar saltos de fila entre páginas y uniformar los márgenes.
+
+---
