@@ -312,6 +312,7 @@ Durante la práctica pude observar de manera más directa cómo organiza la memo
 ### Evidencia fotográfica
 
 ![Evidencia 1](dos2.jpeg)
+
 ![Evidencia 2](tres3.jpeg)
 
 ### Reflexión de aprendizaje
@@ -336,12 +337,19 @@ Durante la práctica contesté conceptos como qué son los registros visibles pa
 ### Evidencia fotográfica
 
 ![Evidencia 1](cuatro4.jpeg)
+
 ![Evidencia 2](cinco5.jpeg)
+
 ![Evidencia 3](seis6.jpeg)
+
 ![Evidencia 4](siete7.jpeg)
+
 ![Evidencia 5](ocho8.jpeg)
+
 ![Evidencia 6](nueve9.jpeg)
+
 ![Evidencia 7](diez10.jpeg)
+
 ![Evidencia 8](once11.jpeg)
 
 ### Reflexión de aprendizaje
@@ -368,6 +376,7 @@ Durante la práctica vimos los tipos de direccionamiento: de registro, inmediato
 ### Evidencia fotográfica
 
 ![Evidencia 1](doce12.jpeg)
+
 ![Evidencia 2](trece13.jpeg)
 
 ### Reflexión de aprendizaje
@@ -392,12 +401,19 @@ En esta práctica trabajamos el Modo 2 - direccionamiento inmediato. Vimos que e
 ### Evidencia fotográfica
 
 ![Evidencia 1](1.png)
+
 ![Evidencia 2](2.png)
+
 ![Evidencia 3](3.png)
+
 ![Evidencia 4](4.png)
+
 ![Evidencia 5](5.png)
+
 ![Evidencia 6](6.png)
+
 ![Evidencia 7](7.png)
+
 ![Evidencia 8](8.png)
 
 ### Reflexión de aprendizaje
@@ -417,14 +433,23 @@ En esta práctica trabajamos con el capítulo 3 - Modos de direccionamiento con 
 
 ### Evidencia fotográfica
 ![Evidencia 1](catorce14.jpeg)
+
 ![Evidencia 2](quince15.jpeg)
+
 ![Evidencia 3](dieciséis16.jpeg)
+
 ![Evidencia 4](diecisiete17.jpeg)
+
 ![Evidencia 5](dieciocho18.jpeg)
+ 
 ![Evidencia 6](diecinueve19.jpeg)
+
 ![Evidencia 7](veinte20.jpeg)
+
 ![Evidencia 8](veintiuno21.jpeg)
+
 ![Evidencia 9](veintidos22.jpeg)
+
 ![Evidencia 10](veintitres23.jpeg)
 
 ### Reflexión de aprendizaje
@@ -513,23 +538,41 @@ Se comprendió cómo equilibrar los componentes para evitar cuellos de botella (
 ### Evidencia fotográfica
 
 ![Evidencia 1](dosdos.png)
+
 ![Evidencia 2](trestres.png)
+
 ![Evidencia 3](cuatrocuatro.png)
+
 ![Evidencia 4](cincocinco.png)
+
 ![Evidencia 5](seisseis.png)
+
 ![Evidencia 6](sietesiete.png)
+
 ![Evidencia 7](ochoocho.png)
+
 ![Evidencia 8](nuevenueve.png)
+
 ![Evidencia 9](diezdiez.png)
+
 ![Evidencia 10](onceonce.png)
+
 ![Evidencia 11](docedoce.png)
+
 ![Evidencia 12](trecetrece.png)
+
 ![Evidencia 13](catorcecatorce.png)
+
 ![Evidencia 14](quincequince.png)
+
 ![Evidencia 15](dieciseisdieciseis.png)
+
 ![Evidencia 16](diecisietediecisiete.jpeg)
+
 ![Evidencia 17](dieciochodieciocho.jpeg)
+
 ![Evidencia 18](diecinuevediecinueve.jpeg)
+
 ![Evidencia 19](veinteveinte.jpeg)
 
 
@@ -555,11 +598,17 @@ La práctica consistió en elaborar una guía técnica paso a paso para realizar
 ### Evidencia fotográfica
 
 ![Evidencia 1](veintiuno2.png)
+
 ![Evidencia 2](veintidos2.png)
+
 ![Evidencia 3](veintitres2.png)
+
 ![Evidencia 4](veinticuatro2.png)
+
 ![Evidencia 5](veinticinco2.png)
+
 ![Evidencia 6](veintiseis2.png)
+
 ![Evidencia 7](veintisiete2.png)
 
 ### Reflexión de aprendizaje
@@ -584,18 +633,31 @@ La práctica consistió en elaborar una presentación sobre la arquitectura del 
 ### Evidencia fotográfica
 
 ![Evidencia 1](2828.png)
+
 ![Evidencia 2](2929.png)
+
 ![Evidencia 3](3030.png)
+
 ![Evidencia 4](3131.png)
+
 ![Evidencia 5](3232.png)
+
 ![Evidencia 6](3333.png)
+
 ![Evidencia 7](3434.png)
+
 ![Evidencia 8](3535.png)
+
 ![Evidencia 9](3636.png)
+
 ![Evidencia 10](3737.png)
+
 ![Evidencia 11](3838.png)
+
 ![Evidencia 12](3939.png)
+
 ![Evidencia 13](4040.png)
+
 ![Evidencia 14](4141.png)
 
 ### Reflexión de aprendizaje
@@ -620,19 +682,33 @@ La práctica consistió en realizar y documentar el mantenimiento preventivo de 
 ### Evidencia fotográfica
 
 ![Evidencia 1](4242.png)
+
 ![Evidencia 2](4343.png)
-![Evidencia 3](4444.png
+
+![Evidencia 3](4444.png)
+
 ![Evidencia 4](4545.png)
+
 ![Evidencia 5](4646.png)
+
 ![Evidencia 6](4747.png)
+
 ![Evidencia 7](4848.png)
+
 ![Evidencia 8](4949.png)
+
 ![Evidencia 9](5050.png)
+
 ![Evidencia 10](5151.png)
+
 ![Evidencia 11](5252.png)
+
 ![Evidencia 12](5353.png)
+
 ![Evidencia 13](5454.png)
+
 ![Evidencia 14](5555.png)
+
 ![Evidencia 15](5656.png)
 
 ### Reflexión de aprendizaje
@@ -644,5 +720,13 @@ Se comprendió la importancia de aplicar criterios de seguridad y prudencia téc
 Distribución de evidencias fotográficas y texto: En el reporte, las fotografías están agrupadas en bloques separados de la narración del procedimiento, y en la bitácora algunas imágenes se intercalan con cortes en los párrafos. Mejora: Integrar pies de foto descriptivos debajo de cada imagen y alinearlas directamente junto al paso correspondiente para una lectura más fluida.
 
 Continuidad de tablas y formato: En ambos documentos, las tablas de registro de actividades dividen algunas filas entre páginas consecutivas y presentan ligeros desfases de alineación. Mejora: Ajustar las propiedades de tabla para evitar saltos de fila entre páginas y uniformar los márgenes.
+
+---
+## Reflexión final
+El desarrollo conjunto de estas actividades permitió conectar la teoría de la arquitectura de computadoras con su aplicación directa en el entorno profesional. Se comprendió que el rendimiento óptimo de un sistema no depende de componentes aislados, sino de la compatibilidad física, eléctrica y lógica entre el procesador, el chipset, la memoria y las interfaces de expansión. Asimismo, llevar a cabo tanto la planeación documental como la intervención física de un equipo real reforzó la importancia del orden técnico, el uso adecuado de herramientas, la prevención de riesgos eléctricos y la prudencia ante limitaciones mecánicas para garantizar la integridad del hardware.   
+
+---
+## Conclusión
+Las evidencias integradas en este portafolio reflejan el cumplimiento satisfactorio de las competencias planteadas en la unidad. La combinación de análisis presupuestal, investigación de arquitecturas modernas y ejecución controlada de mantenimiento demuestra una formación integral para evaluar, ensamblar y preservar equipos de cómputo de manera eficiente, segura y fundamentada técnicamente.
 
 ---
