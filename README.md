@@ -805,6 +805,7 @@ La actividad consistió en elaborar un mapa conceptual titulado "Arquitecturas d
 
 ![Evidencia 2](rubmapacon.jpeg)
 
+![Evidencia 3](rubmapaconn.jpeg)
 
 
 ### Reflexión de aprendizaje
