@@ -504,7 +504,7 @@ Finalmente, considero que los conocimientos adquiridos durante estas prácticas 
 1. [Rúbrica de la entrega del portafolio de la unidad anterior](#1-rúbrica-portafolio)
 2. [Práctica de Laboratorio 1. Documento de cotización para ensamble de equipos de cómputo](#2-práctica-de-laboratorio-1)
 3. [Actividad. Elaboración de guía de mantenimiento](#3-actividad.-elaboración-de-guía-de-mantenimiento)
-4. [1. Laboratorio Chipset](#4-laboratorio-chipset)
+4. [Laboratorio Chipset](#4-laboratorio-chipset)
 5. [Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo](#5-práctica-de-laboratorio-2)
 
 [Reflexión final](#reflexión-final)
@@ -589,7 +589,7 @@ Formato y presentación de costos: Las listas extensas con capturas de pantalla 
 Elementos de navegación del documento: Al tener 15 páginas y dos secciones principales, hace falta una guía rápida para ubicar cada apartado. Mejora: Incluir un índice general al inicio y numeración en las páginas para facilitar la lectura.
 
 ---
-## Actividad. Elaboración de guía de mantenimiento
+## 3. Actividad. Elaboración de guía de mantenimiento
 
 ### Descripción de la actividad
 
@@ -624,7 +624,7 @@ Cortes de tabla y formato de listas: La tabla de componentes internos se corta e
 Apoyo visual y navegación: El documento es puramente textual y carece de apoyo gráfico para identificar piezas o pasos de limpieza, además de no contar con índice ni numeración de páginas. Mejora: Agregar diagramas ilustrativos de los componentes de la laptop, un índice inicial y números de página.
 
 ---
-## 1. Laboratorio Chipset
+## 4. Laboratorio Chipset
 
 ### Descripción de la actividad
 
@@ -673,7 +673,7 @@ Síntesis visual en diagramas técnicos: Algunos esquemas de interconexión cont
 Elementos de apoyo para la exposición: La presentación cumple con el contenido teórico y las referencias requeridas. Mejora: Añadir una diapositiva breve de conclusiones generales antes de las referencias y numerar las láminas para agilizar la navegación durante la sesión de preguntas.
 
 ---
-## Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo
+## 5. Práctica  de laboratorio 2. Mantenimiento de equipos de cómputo
 
 ### Descripción de la actividad
 
@@ -730,3 +730,100 @@ El desarrollo conjunto de estas actividades permitió conectar la teoría de la 
 Las evidencias integradas en este portafolio reflejan el cumplimiento satisfactorio de las competencias planteadas en la unidad. La combinación de análisis presupuestal, investigación de arquitecturas modernas y ejecución controlada de mantenimiento demuestra una formación integral para evaluar, ensamblar y preservar equipos de cómputo de manera eficiente, segura y fundamentada técnicamente.
 
 ---
+# PORTAFOLIO DE EVIDENCIAS
+
+## Arquitectura de Computadoras
+
+**Nombre del alumno:** Manuel Isaias Tzuc Euan 
+
+**Asignatura:** Arquitectura de Computadoras  
+
+**Docente:** I.S.C. Gabriel Ubaldo González Cauich  
+
+**Institución:** TecNM Campus Motul 
+
+**Semestre:** 5
+
+**Grupo:** B
+
+**Unidad:** 4
+
+**Periodo:** 2026B
+
+---
+## Índice
+[Introducción](#introdicción) 
+
+[Objetivo](#objetivo)
+1. [ADA 1. Ley de Amdahl y procesamiento paralelo](#1-ada1)
+2. [ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo](#2-ada2)
+
+[Reflexión final](#reflexión-final)
+
+[Conclusión](#conclusión)
+
+---
+## Introducción
+El presente reporte reúne las evidencias de aprendizaje correspondientes a la Unidad 4, enfocada en el estudio del procesamiento paralelo y las arquitecturas de alto rendimiento. A lo largo de esta unidad, se abordaron tanto los fundamentos matemáticos que determinan los límites de aceleración de un sistema computacional mediante la Ley de Amdahl, como la clasificación estructural de las arquitecturas paralelas a través de la Taxonomía de Flynn y su aplicación práctica en el ámbito del supercómputo a nivel mundial y nacional.
+
+---
+## Objetivo
+Analizar y comprender los principios teóricos, matemáticos y estructurales del procesamiento paralelo y las arquitecturas de alto rendimiento, evaluando las ganancias de velocidad en sistemas optimizados mediante la Ley de Amdahl e identificando la taxonomía, métricas de desempeño y casos reales de supercómputo.
+
+---
+## 1. ADA 1. Ley de Amdahl y procesamiento paralelo
+
+### Descripción de la actividad
+
+La actividad consistió en resolver dos ejercicios prácticos aplicando la Ley de Amdahl para calcular la aceleración teórica ($S$) de un sistema. En el primer ejercicio se evaluó el impacto de paralelizar el $80\%$ de un programa con $4$ procesadores (obteniendo $S = 2.5$), y en el segundo se calculó la mejora al usar un procesador $10$ veces más rápido en un servicio web con un $60\%$ de tiempo de espera de E/S (obteniendo $S = 1.5625$). 
+
+### Evidencia fotográfica
+
+![Evidencia 1](eje1111.jpeg)
+![Evidencia 2](eje2222.jpeg)
+
+
+
+### Reflexión de aprendizaje
+
+Aprendí que el rendimiento de un sistema no aumenta de forma proporcional al mejorar un solo componente o añadir procesadores, ya que las tareas secuenciales y los tiempos de espera de Entrada/Salida actúan como un cuello de botella que limita la aceleración total. Esto demuestra que, antes de invertir en hardware más potente, es indispensable identificar y optimizar las partes no paralelizables de un proceso.
+
+### Análisis de errores y propuesta de mejora
+
+No se presentaron errores en el desarrollo de la actividad, ya que los datos, la aplicación de la fórmula y los resultados matemáticos de ambos ejercicios son completamente correctos. Lo único que mejoraría es añadir una breve especificación textual en cada paso del procedimiento para detallar con mayor claridad qué operación o sustitución se realizó en cada etapa.
+
+---
+## 2. ADA 2. Mapa conceptual de Procesamiento Paralelo y Supercómputo
+
+### Descripción de la actividad
+
+La actividad consistió en elaborar un mapa conceptual titulado "Arquitecturas de alto rendimiento, taxonomía y supercómputo", partiendo del procesamiento paralelo como concepto central. En él se estructuraron tres ejes principales: la clasificación mediante la Taxonomía de Flynn (SISD, SIMD, MISD y MIMD), la medición de rendimiento en supercómputo a través del ranking TOP500 y las escalas de FLOPS (Teraflop, Petaflop y Exaflop), y su implementación nacional mediante la supercomputadora Miztli-LANCAD de la UNAM, respaldado con sus respectivas fuentes de información.
+
+### Evidencia fotográfica
+
+![Evidencia 1](mapacon.jpeg)
+
+![Evidencia 2](rubmapacon.jpeg)
+
+
+
+### Reflexión de aprendizaje
+
+Aprendí cómo se organizan y clasifican las arquitecturas de procesamiento paralelo y de qué manera se mide la capacidad real de los sistemas de alto rendimiento a escala global y nacional. Relacionar la teoría de la Taxonomía de Flynn con ejemplos concretos de supercomputadoras y métricas como los Exaflops permite dimensionar la magnitud tecnológica necesaria para resolver problemas científicos complejos en la actualidad.
+
+### Análisis de errores y propuesta de mejora
+
+No se presentaron errores conceptuales, estructurales ni de contenido en el mapa, ya que la jerarquía de ideas, los datos técnicos y las referencias bibliográficas son completamente correctos. Lo único que mejoraría es remarcar con un plumón negro las palabras de enlace que están escritas a lapicero para darles mayor contraste y hacer que resalten más visualmente.
+
+---
+## Reflexión final
+El desarrollo conjunto de ambas actividades permitió vincular el análisis cuantitativo con la comprensión estructural de los sistemas de cómputo modernos. Por un lado, los ejercicios de la Ley de Amdahl evidenciaron que el rendimiento global depende críticamente de las tareas secuenciales y los tiempos de espera; por otro, el mapa conceptual permitió visualizar cómo se diseñan las arquitecturas (SISD, SIMD, MISD, MIMD) y cómo se mide su capacidad en escalas de hasta Exaflops para superar dichas limitaciones en infraestructuras reales como Miztli o los sistemas del ranking TOP500.   
+
+---
+## Conclusión
+Los temas abordados en la Unidad 4 son fundamentales para la formación en ingeniería y arquitectura de computadoras, ya que demuestran que el incremento en la capacidad de procesamiento requiere tanto de un diseño de hardware especializado como de una optimización eficiente del software. Comprender los límites teóricos de la paralelización y el funcionamiento de las arquitecturas de alto rendimiento proporciona las bases necesarias para evaluar, diseñar y aprovechar sistemas computacionales capaces de resolver problemas de alta complejidad.
+
+---
+
+
+
