@@ -438,7 +438,7 @@ En esta práctica trabajamos con el capítulo 3 - Modos de direccionamiento con 
 
 ![Evidencia 3](dieciséis16.jpeg)
 
-![Evidencia 4](diecisiete17.jpeg)
+![Evidencia 4](dieciciete17.jpeg)
 
 ![Evidencia 5](dieciocho18.jpeg)
  
