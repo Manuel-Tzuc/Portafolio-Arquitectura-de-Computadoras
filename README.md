@@ -775,7 +775,7 @@ Analizar y comprender los principios teóricos, matemáticos y estructurales del
 
 ### Descripción de la actividad
 
-La actividad consistió en resolver dos ejercicios prácticos aplicando la Ley de Amdahl para calcular la aceleración teórica ($S$) de un sistema. En el primer ejercicio se evaluó el impacto de paralelizar el $80\%$ de un programa con $4$ procesadores (obteniendo $S = 2.5$), y en el segundo se calculó la mejora al usar un procesador $10$ veces más rápido en un servicio web con un $60\%$ de tiempo de espera de E/S (obteniendo $S = 1.5625$). 
+La actividad consistió en resolver dos ejercicios prácticos aplicando la Ley de Amdahl para calcular la aceleración teórica (S) de un sistema. En el primer ejercicio se evaluó el impacto de paralelizar el 80% de un programa con 4 procesadores (obteniendo S = 2.5), y en el segundo se calculó la mejora al usar un procesador 10 veces más rápido en un servicio web con un 60% de tiempo de espera de E/S (obteniendo S = 1.5625). 
 
 ### Evidencia fotográfica
 
