@@ -87,7 +87,6 @@ En esta actividad se realizó una prueba diagnóstica con el propósito de ident
 En esta actividad pude identificar los conocimientos que ya tenía sobre los temas relacionados con la arquitectura de computadoras y también reconocer aquellos aspectos que necesitaba reforzar, algo bueno de esta evaluación diagnóstica fue que más allá de solo ver los errores pude responder el cuestionario hasta tener las respuestas correctas y así poder tener más conocimiento.
 
 ### Análisis de errores y propuesta de mejora
-
 Al realizar la prueba diagnóstica pude identificar algunos temas en los que tuve dificultades. Para mejorar, considero necesario repasar los conceptos vistos en clase, consultar el material de apoyo y practicar con diferentes ejercicios para fortalecer mis conocimientos, incluso para mejorar específicamente esos conocimientos que me fueron difíciles puedo revisar las preguntas con las respuestas correctas que copié en mi libreta como se muestra en la evidencia.
 
 ---
