@@ -555,9 +555,9 @@ La práctica consistió en elaborar una guía técnica paso a paso para realizar
 ### Evidencia fotográfica
 
 ![Evidencia 1](veintiuno2.png)
-![Evidencia 2](veitidos2.png)
+![Evidencia 2](veintidos2.png)
 ![Evidencia 3](veintitres2.png)
-![Evidencia 4](veinticuatro4.png)
+![Evidencia 4](veinticuatro2.png)
 ![Evidencia 5](veinticinco2.png)
 ![Evidencia 6](veintiseis2.png)
 ![Evidencia 7](veintisiete2.png)
