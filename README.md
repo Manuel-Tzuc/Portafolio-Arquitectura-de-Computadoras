@@ -527,8 +527,8 @@ Se comprendió cómo equilibrar los componentes para evitar cuellos de botella (
 ![Evidencia 13](catorcecatorce.png)
 ![Evidencia 14](quincequince.png)
 ![Evidencia 15](dieciseisdieciseis.png)
-![Evidencia 16](diecisietediecisiete.png)
-![Evidencia 17](dieciochodieciocho.png)
+![Evidencia 16](diecisietediecisiete.jpeg)
+![Evidencia 17](dieciochodieciocho.jpeg)
 ![Evidencia 18](diecinuevediecinueve.jpeg)
 ![Evidencia 19](veinteveinte.jpeg)
 
